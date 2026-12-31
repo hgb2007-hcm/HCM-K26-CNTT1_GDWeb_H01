@@ -2,30 +2,30 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <title>Document</title>
-  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lúa Mì Bakery – Bánh tươi mỗi ngày</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header"> <!-- doi thanh header -->
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">Lúa Mì Bakery- Bánh ngọt mỗi ngày</a>
-      <nav class="main-nav"> <!-- doi thanh nav -->
+      <a class="logo" href="index.html">Lúa Mì Bakery</a>
+      <nav class="main-nav">
         <ul>
           <li><a href="index.html#banh-ngot">Bánh ngọt</a></li>
           <li><a href="index.html#bang-gia">Bảng giá</a></li>
           <li><a href="dat-banh.html">Đặt bánh</a></li>
         </ul>
-      </div>
-      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      </nav>
       <form class="search-form" method="get" action="index.html">
-        <label for="">Tìm bánh</label>
-        <input type="text" id="tu-khoa" placeholder="Bánh kem, mousse...">
+        <label for="tu-khoa">Tìm bánh</label>
+        <input type="text" id="tu-khoa" name="tu-khoa" placeholder="Bánh kem, mousse...">
         <button type="submit">Tìm</button>
       </form>
     </div>
-  </div>
+  </header>
 
-  <main class="container"> <!-- doi thanh main -->
+  <main class="container">
     <h1>Bánh tươi nướng mỗi sáng</h1>
     <img class="banner" src="images/banner.jpg" alt="Ảnh giới thiệu Lúa Mì Bakery" width="1200" height="400">
 
@@ -120,15 +120,14 @@
           </tr>
         </tfoot>
       </table>
-      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
     </section>
-  </div>
+  </main>
 
-  <footer class="site-footer"> <!-- doi thanh footer -->
+  <footer class="site-footer">
     <div class="container">
       <p>Lúa Mì Bakery – 18 Hàng Bông, Hà Nội</p>
       <p><a href="https://www.facebook.com/luami.demo">Facebook Lúa Mì Bakery</a></p>
     </div>
-  </div>
+  </footer>
 </body>
 </html>

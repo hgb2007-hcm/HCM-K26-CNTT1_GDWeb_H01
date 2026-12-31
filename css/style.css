@@ -1,30 +1,38 @@
 /* Lúa Mì Bakery – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
 
 /* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
-/* HOAN_THIEN */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 /* ===== Mục 4.4: định dạng chung ===== */
 
 body {
   margin: 0;
-  /* HOAN_THIEN: font-family, color, line-height, background-color */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3f2a1d;
+  line-height: 1.5;
+  background-color: #fff8f0;
 }
 
 h1 {
-  /* HOAN_THIEN */
+  color: #7c2d12;
 }
 
 .main-nav a {
-  /* HOAN_THIEN */
+  color: #3f2a1d;
+  text-decoration: none;
 }
 
 /* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
 .price {
-  color: b45309;
+  color: #b45309;
   font-weight: 700;
 }
 
-btn {
+.btn {
   display: inline-block;
   padding: 0.5rem 1rem;
   border-radius: 6px;
@@ -44,12 +52,18 @@ btn {
 /* ===== Mục 4.5: Box Model và Position ===== */
 
 .container {
-  /* HOAN_THIEN */
+  width: calc(100% - 2rem);
+  max-width: 1152px;
+  margin: 0 auto;
 }
 
 .card {
   flex-basis: 100%;
-  /* HOAN_THIEN */
+  position: relative;
+  padding: 1rem;
+  border: 1px solid #ead7c3;
+  border-radius: 10px;
+  background-color: #ffffff;
 }
 
 .badge {
@@ -59,20 +73,26 @@ btn {
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 700;
-  /* HOAN_THIEN */
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
 }
 
 .site-header {
   background-color: #ffffff;
   border-bottom: 1px solid #ead7c3;
-  /* HOAN_THIEN */
+  position: relative;
+  z-index: 1;
 }
 
 /* ===== Mục 4.6: Flexbox ===== */
 
 .header-inner {
   padding: 0.75rem 0;
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
 }
 
 .logo {
@@ -83,21 +103,33 @@ btn {
 }
 
 .main-nav ul {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .card-list {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .card-footer {
-  /* HOAN_THIEN */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 
 /* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
 
 img {
   display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .card img {
@@ -246,4 +278,32 @@ tfoot td {
 }
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
-/* PHA_2 */
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .main-nav {
+    margin-left: auto;
+  }
+
+  .search-form {
+    margin-left: 1.25rem;
+  }
+
+  .card {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: calc((100% - 2rem) / 3);
+  }
+}
