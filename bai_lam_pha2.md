@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:*Hồ Gia Bảo*
 - **Lớp:*CNTT 1*
-- **Link repository:**
+- **Link repository:*https://github.com/hgb2007-hcm/HCM-K26-CNTT1_GDWeb_H01*
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
